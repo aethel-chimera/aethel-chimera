@@ -112,28 +112,17 @@ export default function Preloader({ onDone }) {
       <div ref={rightRef} className="absolute inset-y-0 right-0 w-1/2 bg-obsidian" />
 
       <div className="relative z-10 h-full flex flex-col items-center justify-center gap-10">
-        {/* monograma Æ desenhado por stroke */}
-        <svg ref={monoRef} viewBox="0 0 120 100" className="w-24 h-20" aria-hidden="true">
-          <text
-            x="60"
-            y="78"
-            textAnchor="middle"
-            fontFamily="termina, 'Space Grotesk', sans-serif"
-            fontSize="88"
-            fontWeight="600"
-            fill="none"
-            stroke="#F4F2EC"
-            strokeWidth="1.2"
-            style={{
-              strokeDasharray: 600,
-              strokeDashoffset: 600,
-              animation: 'monogram-draw 2s ease forwards',
-            }}
-          >
-            Æ
-          </text>
-          <style>{`@keyframes monogram-draw { to { stroke-dashoffset: 0; } }`}</style>
-        </svg>
+        {/* monograma AE da marca, revelado da esquerda para a direita */}
+        <img
+          ref={monoRef}
+          src="/image/logo-mark.svg"
+          alt=""
+          width="922"
+          height="570"
+          className="w-32 h-auto"
+          style={{ animation: 'monogram-reveal 1.6s ease forwards' }}
+        />
+        <style>{`@keyframes monogram-reveal { from { clip-path: inset(0 100% 0 0); } to { clip-path: inset(0 0 0 0); } }`}</style>
 
         <div ref={counterRef} className="flex flex-col items-center gap-4">
           <span className="font-mono text-5xl text-ivory tabular-nums">
