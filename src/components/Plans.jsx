@@ -5,7 +5,7 @@ import SectionHead from './SectionHead'
 
 // abre o WhatsApp já dizendo QUAL plano o cliente quer (mensagem contextual)
 function openPlanWhatsApp(plan) {
-  const msg = `Olá! Vim pelo site da Aethel Chimera e quero contratar o plano ${plan.name} (${plan.price}${plan.period}).`
+  const msg = `Olá! Vim pelo site da Aethel Company e quero contratar o plano ${plan.name} (${plan.price}${plan.period}).`
   window.open(waLink(undefined, msg), '_blank', 'noopener,noreferrer')
 }
 
@@ -13,7 +13,7 @@ export default function Plans() {
   return (
     <section id="planos" className="relative z-[3] px-page py-32">
       <div className="mb-16 max-w-2xl">
-        <SectionHead index="08" kicker="Operação contínua" title="Manutenção" accent="mensal" className="mb-6" />
+        <SectionHead index="10" kicker="Operação contínua" title="Manutenção" accent="mensal" className="mb-6" />
         <p className="text-titanium leading-relaxed">
           O site não termina no lançamento. Escolha o nível de operação contínua para manter o
           organismo saudável e em evolução.

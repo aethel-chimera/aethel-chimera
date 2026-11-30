@@ -73,7 +73,7 @@ export default function Hero({ ready, reducedMotion }) {
             </span>
           </h1>
           <p className="hero-sub mt-8 text-titanium text-lg max-w-xl leading-relaxed">
-            A Aethel Chimera projeta, constrói e mantém o ecossistema digital completo da sua
+            A Aethel Company projeta, constrói e mantém o ecossistema digital completo da sua
             empresa: site, tráfego, conteúdo e evolução contínua.
           </p>
           <div className="mt-10 flex flex-wrap items-center gap-5">

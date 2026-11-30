@@ -1,7 +1,7 @@
-# MCP - Mapa de Contexto do Projeto · Aethel Chimera
+# MCP - Mapa de Contexto do Projeto · Aethel Company
 
 > Documento de referência da estrutura, arquitetura e estado do site-vitrine
-> da **Aethel Chimera**. Serve de contexto compartilhado para continuar o
+> da **Aethel Company**. Serve de contexto compartilhado para continuar o
 > desenvolvimento. Mantenha-o atualizado quando a arquitetura mudar.
 >
 > Última revisão: **2026-06-23** · Branch principal: `main`
@@ -10,7 +10,7 @@
 
 ## 1. O que é
 
-Site-vitrine e **catálogo vivo** da Aethel Chimera - agência de "engenharia de
+Site-vitrine e **catálogo vivo** da Aethel Company - agência de "engenharia de
 presença digital" (landing pages, reestruturação de sites, manutenção mensal,
 social media, tráfego pago, integrações). Não é um site institucional comum: é
 uma **experiência imersiva de scroll** (escola Active Theory / Igloo / Lusion)
@@ -60,8 +60,8 @@ aethel-chimera/
 ├── MCP.md                  # ESTE documento
 │
 ├── public/
-│   ├── logo-white.png      # logo completa branca (header)
-│   ├── logo-mark.png       # só o símbolo da quimera (favicon + amostragem de pixels do logo de partículas)
+│   ├── logo-white.png      # selo completo Aethel Company (JSON-LD)
+│   ├── logo-mark.svg       # monograma AE (navbar); logo-seal.webp = selo no rodapé
 │   ├── og.png              # Open Graph
 │   ├── robots.txt
 │   ├── models/             # GLB do mundo 3D

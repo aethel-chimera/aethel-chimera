@@ -25,7 +25,7 @@ export default function Footer() {
     <footer id="rodape" className="relative z-[3] bg-gradient-to-b from-transparent to-obsidian-deep/70 mt-12 px-page pt-20 pb-10">
       <div className="grid md:grid-cols-[1.4fr_1fr_1fr_1fr] gap-12 mb-20">
         <div>
-          <img src="/image/logo-mark.webp" alt="Aethel Chimera" width="107" height="112" className="h-28 w-auto mb-6" loading="lazy" />
+          <img src="/image/logo-seal.webp" alt="Aethel Company" width="112" height="112" className="h-28 w-auto mb-6" loading="lazy" />
           <p className="text-titanium text-sm leading-relaxed max-w-xs">
             Engenharia de presença digital. Site, tráfego, conteúdo e evolução contínua em um único
             organismo.
@@ -93,8 +93,8 @@ export default function Footer() {
       </div>
 
       <div className="border-t border-ivory/10 pt-8 flex flex-col md:flex-row justify-between gap-4">
-        <p className="mono-label text-titanium/70">Aethel Chimera © 2026</p>
-        <p className="mono-label text-titanium/70">Construído pela própria Aethel Chimera.</p>
+        <p className="mono-label text-titanium/70">Aethel Company © 2026</p>
+        <p className="mono-label text-titanium/70">Construído pela própria Aethel Company.</p>
       </div>
     </footer>
   )

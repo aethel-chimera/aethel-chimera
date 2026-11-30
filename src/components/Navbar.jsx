@@ -82,12 +82,11 @@ export default function Navbar() {
         <nav className="flex items-center justify-between px-page h-16" aria-label="Principal">
           {/* pílula de marca + status no estilo AT */}
           <div className="at-pill">
-            <a href="#hero" className="flex items-center gap-2 leading-none" aria-label="Aethel Chimera - início">
-              <img src="/image/logo-mark.webp" alt="Aethel Chimera" width="23" height="24" className="h-6 w-auto" />
-              <span className="font-display font-semibold text-lg text-ivory">Æ</span>
+            <a href="#hero" className="flex items-center gap-2 leading-none" aria-label="Aethel Company - início">
+              <img src="/image/logo-mark.svg" alt="Aethel Company" width="39" height="24" className="h-6 w-auto" />
             </a>
             <span className="connector" aria-hidden="true" />
-            <span className="mono-label text-[0.6rem] text-titanium hidden sm:inline">Aethel//Chimera</span>
+            <span className="mono-label text-[0.6rem] text-titanium hidden sm:inline">Aethel//Company</span>
           </div>
 
           <ul className="hidden md:flex items-center gap-7">
@@ -189,7 +188,7 @@ export default function Navbar() {
             </a>
           </div>
 
-          <p className="mono-label text-titanium/60 mt-10">Aethel Chimera - Engenharia de presença digital</p>
+          <p className="mono-label text-titanium/60 mt-10">Aethel Company - Engenharia de presença digital</p>
         </div>
       )}
     </>

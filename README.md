@@ -1,6 +1,6 @@
-# Aethel Chimera - Experiência Imersiva
+# Aethel Company - Experiência Imersiva
 
-Site-vitrine e catálogo vivo da Aethel Chimera. React 19 + Vite, Tailwind CSS, GSAP + ScrollTrigger, Lenis e Three.js.
+Site-vitrine e catálogo vivo da Aethel Company. React 19 + Vite, Tailwind CSS, GSAP + ScrollTrigger, Lenis e Three.js.
 
 ## Rodar
 
@@ -22,8 +22,8 @@ Todo o conteúdo editável vive em [src/data.js](src/data.js):
 
 ## Assets
 
-- `public/logo-white.png` - logo completa branca, fundo transparente, sem marcas d'água
-- `public/logo-mark.png` - só o símbolo da quimera (favicon)
+- `public/image/logo-white.png` - selo completo Aethel Company, off-white, fundo transparente
+- `public/image/logo-mark.svg` - só o monograma AE (navbar); `logo-seal.webp` - selo no rodapé
 - `public/og.png` - imagem Open Graph
 
 ## Notas técnicas
