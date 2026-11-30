@@ -33,7 +33,7 @@ const EMPTY = {
   ideia: '', contexto: '', prazo: '', origem: '',
 }
 
-export default function BriefingRequest({ invest }) {
+export default function BriefingRequest({ invest, template, onClearTemplate }) {
   const [form, setForm] = useState(EMPTY)
   const [servicos, setServicos] = useState([])
   const [enviado, setEnviado] = useState(false)
@@ -58,6 +58,7 @@ export default function BriefingRequest({ invest }) {
     if (form.cidade) L.push('Cidade / UF: ' + form.cidade)
     if (form.siteAtual) L.push('Site ou perfil atual: ' + form.siteAtual)
     L.push('')
+    if (template) L.push('Template escolhido: ' + template)
     L.push('Serviços desejados: ' + (servicos.length ? servicos.join(', ') : 'ainda não sei'))
     L.push('Investimento mensal previsto: ' + brl(invest))
     if (form.prazo) L.push('Prazo desejado: ' + form.prazo)
@@ -65,7 +66,7 @@ export default function BriefingRequest({ invest }) {
     if (form.ideia) L.push('', 'IDEIA DO PROJETO', form.ideia)
     if (form.contexto) L.push('', 'CONTEXTO E EXPECTATIVAS', form.contexto)
     return L.join('\n')
-  }, [form, servicos, invest])
+  }, [form, servicos, invest, template])
 
   const onSubmit = async (e) => {
     e.preventDefault()
@@ -168,6 +169,21 @@ export default function BriefingRequest({ invest }) {
         Marque os serviços, conte a ideia e o que precisamos entender do seu negócio. O valor do
         slider acima vai junto como expectativa de investimento - é com ele que montamos a proposta.
       </p>
+
+      {/* template escolhido na seção de templates */}
+      {template && (
+        <div className="mb-8 flex flex-wrap items-center gap-x-3 gap-y-2 rounded-xl border border-amber/25 bg-amber/5 px-4 py-3.5">
+          <span className="mono-label text-titanium/70">Template escolhido</span>
+          <span className="font-display text-lg font-semibold text-amber">{template}</span>
+          <button
+            type="button"
+            onClick={onClearTemplate}
+            className="mono-label !text-[0.55rem] text-titanium underline underline-offset-2 hover:text-amber"
+          >
+            Remover
+          </button>
+        </div>
+      )}
 
       {/* serviços desejados */}
       <fieldset className="mb-8">

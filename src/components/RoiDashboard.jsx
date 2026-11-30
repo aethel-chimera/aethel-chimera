@@ -67,7 +67,7 @@ const SCALE_REF = 1.1 * Math.max(...CHANNELS.map((c) => channelReturn(c, INVEST_
 // ordem entre canais - e cada barra continua rotulada com o valor exato em R$.
 const BAR_GAMMA = 0.7
 
-export default function RoiDashboard({ invest, setInvest }) {
+export default function RoiDashboard({ invest, setInvest, template, onClearTemplate }) {
   const [hover, setHover] = useState(null)
 
   const data = useMemo(() => {
@@ -87,7 +87,7 @@ export default function RoiDashboard({ invest, setInvest }) {
   return (
     <section id="retorno" className="relative z-[3] px-page py-32">
       <div className="relative z-10 mb-14 max-w-2xl">
-        <SectionHead index="05" kicker="Investimento × retorno" title="Calculadora" accent="de retorno" className="mb-6" />
+        <SectionHead index="07" kicker="Investimento × retorno" title="Calculadora" accent="de retorno" className="mb-6" />
         <p className="text-titanium leading-relaxed">
           Ajuste o investimento mensal e veja o retorno projetado por canal. A métrica combina os
           serviços da Aethel em um <span className="text-ivory">Índice de Retorno</span> - quanto cada
@@ -233,7 +233,7 @@ export default function RoiDashboard({ invest, setInvest }) {
           propósito: o valor do slider vira a expectativa orçamentária do
           briefing, sem a pessoa digitar nada de novo. */}
       <div id="briefing" className="relative z-10 mx-auto mt-8 w-full max-w-6xl lg:mt-12 scroll-mt-24">
-        <BriefingRequest invest={invest} />
+        <BriefingRequest invest={invest} template={template} onClearTemplate={onClearTemplate} />
       </div>
 
     </section>

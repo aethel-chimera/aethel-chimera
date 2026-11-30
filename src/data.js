@@ -1,5 +1,5 @@
 // ---------------------------------------------------------------------------
-// Dados estruturados da Aethel Chimera. Substituíveis por CMS sem tocar nos
+// Dados estruturados da Aethel Company. Substituíveis por CMS sem tocar nos
 // componentes: cada seção consome apenas estes arrays.
 // ---------------------------------------------------------------------------
 
@@ -87,7 +87,7 @@ export const SERVICES = [
 ]
 
 // ---------------------------------------------------------------------------
-// CATÁLOGO - clientes REAIS da Aethel Chimera (fonte: CRM "Empresas" no Notion).
+// CATÁLOGO - clientes REAIS da Aethel Company (fonte: CRM "Empresas" no Notion).
 // `metrics` lista o ESCOPO ENTREGUE, não resultados inventados: enquanto os
 // números reais de cada conta não forem apurados, nada de porcentagem fictícia.
 // `instagram`/`site` só são preenchidos quando o canal está confirmado.
@@ -332,9 +332,43 @@ export const PLANS = [
   },
 ]
 
+// ---------------------------------------------------------------------------
+// TEMPLATES - pack de modelos de exemplo. São pontos de partida: a pessoa
+// escolhe um ou traz a própria ideia, e o pedido cai no briefing.
+// Trocar `preview` por uma imagem (ex.: '/image/template-loja.webp') quando
+// as prévias reais existirem; sem `preview`, o card mostra um placeholder.
+// ---------------------------------------------------------------------------
+export const TEMPLATES = [
+  {
+    id: 'landing-captacao',
+    name: 'Landing de captação',
+    segment: 'Serviços e profissionais liberais',
+    summary: 'Uma página direta que leva o visitante do anúncio ao contato no WhatsApp.',
+    tags: ['Landing Page', 'WhatsApp'],
+    preview: null,
+  },
+  {
+    id: 'loja-virtual',
+    name: 'Loja virtual',
+    segment: 'Comércio e e-commerce',
+    summary: 'Catálogo de produtos, carrinho e checkout com Pix e cartão.',
+    tags: ['E-commerce', 'Pix'],
+    preview: null,
+  },
+  {
+    id: 'site-institucional',
+    name: 'Site institucional',
+    segment: 'Empresas e clínicas',
+    summary: 'Apresenta a empresa, os serviços e a equipe, com agendamento e contato.',
+    tags: ['Institucional', 'Agendamento'],
+    preview: null,
+  },
+]
+
 export const NAV_LINKS = [
   { label: 'Serviços', href: '#servicos' },
   { label: 'Catálogo', href: '#catalogo' },
+  { label: 'Templates', href: '#templates' },
   { label: 'Processo', href: '#processo' },
   { label: 'Resultados', href: '#resultados' },
   { label: 'Contato', href: '#contato' },
@@ -357,7 +391,7 @@ export const TICKER_ITEMS = [
 // `waLink()` monta o link do WhatsApp já com o texto de abertura.
 // ---------------------------------------------------------------------------
 const WHATSAPP_MSG =
-  'Olá! Vim pelo site da Aethel Chimera e quero iniciar um projeto.'
+  'Olá! Vim pelo site da Aethel Company e quero iniciar um projeto.'
 
 export const CONTACT = {
   email: 'aethelchimera@gmail.com',

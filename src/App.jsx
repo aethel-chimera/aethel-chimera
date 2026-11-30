@@ -10,8 +10,10 @@ import ConsoleHUD from './components/ConsoleHUD'
 import Navbar from './components/Navbar'
 import Hero from './components/Hero'
 import Manifesto from './components/Manifesto'
+import Section3D from './components/Section3D'
 import Services from './components/Services'
 import Catalog from './components/Catalog'
+import Templates from './components/Templates'
 import Process from './components/Process'
 import RoiDashboard from './components/RoiDashboard'
 import Results from './components/Results'
@@ -32,6 +34,17 @@ export default function App() {
   const [detail, setDetail] = useState(null) // índice do projeto aberto (ou null)
   // investimento mensal - estado compartilhado entre o diagnóstico (Process) e a calculadora de retorno (RoiDashboard)
   const [invest, setInvest] = useState(8000)
+  // template escolhido na seção de templates (null = ideia própria); vai junto no briefing
+  const [template, setTemplate] = useState(null)
+
+  const pickTemplate = useCallback((name) => {
+    setTemplate(name)
+    // rola até o formulário pelo Lenis (mesmo caminho das âncoras internas)
+    const target = document.getElementById('briefing')
+    if (!target) return
+    if (window.__lenis) window.__lenis.scrollTo(target, { offset: -64 })
+    else target.scrollIntoView({ behavior: 'smooth' })
+  }, [])
 
   const handlePreloaderDone = useCallback(() => setLoaded(true), [])
 
@@ -87,9 +100,16 @@ export default function App() {
       <main>
         <Hero ready={loaded} reducedMotion={reducedMotion} />
         <Manifesto reducedMotion={reducedMotion} />
+        <Section3D />
         <Services reducedMotion={reducedMotion} />
         <Catalog reducedMotion={reducedMotion} onOpenProject={setDetail} />
-        <RoiDashboard invest={invest} setInvest={setInvest} />
+        <Templates onPick={pickTemplate} />
+        <RoiDashboard
+          invest={invest}
+          setInvest={setInvest}
+          template={template}
+          onClearTemplate={() => setTemplate(null)}
+        />
         <Process reducedMotion={reducedMotion} invest={invest} />
         <Results reducedMotion={reducedMotion} />
         <Plans />
